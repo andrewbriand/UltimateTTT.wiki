@@ -25,5 +25,6 @@ The engine should always be ready to receive and respond to commands, regardless
 
 ## TODOs
 
+* UCI to engine: `newgame`, `id`.
 * UCI to engine: set time control parameters. E.g. set increment time, and time awarded after x moves.
 * engine to UCI: more stuff sent in `info`.
