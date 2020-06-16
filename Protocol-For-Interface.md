@@ -1,5 +1,3 @@
-# UTI Protocol
-
 UTI means **U**niversal Ultimate **T**ic-tac-toe **P**rotocol by the way.
 
 ## UTI to Engine
