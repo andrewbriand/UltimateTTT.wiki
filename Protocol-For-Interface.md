@@ -5,17 +5,17 @@ The engine should always be ready to receive and respond to commands, regardless
 ## UTI to Engine
 * `uti` - Tells the engine that it should get ready for UTI. Engine should respond with "utiok" once it's ready.
 * `id` - Tells the engine to identify itself. See "myid".
-* `pos` - Set the *current position* of the engine followed by a subcommand on the same line, e.g. `pos start`.
-    * `start` - Set to starting position
-    * `bgn <bgn_string>` - Set the position using BGN format from bgn_string
-    * `moves [m1] [m2] ...` - Make the given moves on the *current position`
+* `pos` - Set the *current position* of the engine followed by a subcommand on the same line.
+    * `pos start` - Set to starting position
+    * `pos bgn <bgn_string>` - Set the position using BGN format from bgn_string
+    * `pos moves [m1] [m2] ...` - Make the given moves on the *current position`
 
-* `search` - Search on the current position followed by a subcommand on the same line, e.g. `search depth 11`.
-    * `free <xtime> <otime>` - The engine decides on how much time it wants to spend searching, with remaining time for X and remaining time for O given (in miliseconds). This should be used in a game with time control
-    * `forever` - Search until `stopsearch` is sent
-    * `depth <x>` - Search until depth x. E.g. depth 1 means evaluate all positions reached after one move.
-    * `nodes <x>` - Search x nodes and stop
-    * `time <x>` - Search for x miliseconds and stop
+* `search` - Search on the current position followed by a subcommand on the same line.
+    * `search free <xtime> <otime>` - The engine decides on how much time it wants to spend searching, with remaining time for X and remaining time for O given (in miliseconds). This should be used in a game with time control
+    * `search forever` - Search until `stopsearch` is sent
+    * `search depth <x>` - Search until depth x. E.g. depth 1 means evaluate all positions reached after one move.
+    * `search nodes <x>` - Search x nodes and stop
+    * `search time <x>` - Search for x miliseconds and stop
 * `stopsearch` - Stop searching if the engine is searching.
 
 ## Engine to UTI
