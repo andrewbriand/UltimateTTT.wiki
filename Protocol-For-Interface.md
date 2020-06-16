@@ -1,1 +1,29 @@
-protocol
+# UTI Protocol
+
+UTI means **U**niversal Ultimate **T**ic-tac-toe **P**rotocol by the way.
+
+## UTI to Engine
+
+* `pos` - Set the *current position* of the engine followed by a subcommand on the same line.
+    * `start` - Set to starting position
+    * `bgn <bgn_string>` - Set the position using BGN format from bgn_string
+    * `moves [m1] [m2] ...` - Make the given moves on the *current position`
+
+* `search` - Search on the current position followed by a subcommand on the same line.
+    * `free <xtime> <otime>` - The engine decides on how much time it wants to spend searching, with remaining time for X and remaining time for O given (in miliseconds). This should be used in a game with time control
+    * `forever` - Search until `stopsearch` is sent
+    * `depth <x>` - Search until depth x. E.g. depth 1 means evaluate all positions reached after one move.
+    * `nodes <x>` - Search x nodes and stop
+    * `time <x>` - Search for x miliseconds and stop
+* `stopsearch` - Stop searching if the engine is searching.
+
+## Engine to UTI
+
+* `info` - Sent to the engine after the engine has stopped searching. This is followed by a list of key/value pairs on the same line separated by spaces (e.g. `info bestmove=14 eval=150.12`). Below are the possible keys:
+    * `bestmove` - The best move found by the engine. An integer index
+    * `eval` - The score given by the engine to the current position. Positive if better for X and negative if better for O.
+
+## TODOs
+
+* UCI to engine: set time control parameters. E.g. set increment time, and time awarded after x moves.
+* engine to UCI: more stuff sent in `info`.
