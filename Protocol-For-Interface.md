@@ -2,12 +2,12 @@ UTI means **U**niversal Ultimate **T**ic-tac-toe **P**rotocol by the way.
 
 ## UTI to Engine
 
-* `pos` - Set the *current position* of the engine followed by a subcommand on the same line.
+* `pos` - Set the *current position* of the engine followed by a subcommand on the same line, e.g. `pos start`.
     * `start` - Set to starting position
     * `bgn <bgn_string>` - Set the position using BGN format from bgn_string
     * `moves [m1] [m2] ...` - Make the given moves on the *current position`
 
-* `search` - Search on the current position followed by a subcommand on the same line.
+* `search` - Search on the current position followed by a subcommand on the same line, e.g. `search depth 11`.
     * `free <xtime> <otime>` - The engine decides on how much time it wants to spend searching, with remaining time for X and remaining time for O given (in miliseconds). This should be used in a game with time control
     * `forever` - Search until `stopsearch` is sent
     * `depth <x>` - Search until depth x. E.g. depth 1 means evaluate all positions reached after one move.
