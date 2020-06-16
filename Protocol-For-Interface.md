@@ -4,7 +4,7 @@ The engine should always be ready to receive and respond to commands, regardless
 
 ## UTI to Engine
 * `uti` - Tells the engine that it should get ready for UTI. Engine should respond with "utiok" once it's ready.
-* `id` - Tells the engine to identify itself. See 
+* `id` - Tells the engine to identify itself. See "myid".
 * `pos` - Set the *current position* of the engine followed by a subcommand on the same line, e.g. `pos start`.
     * `start` - Set to starting position
     * `bgn <bgn_string>` - Set the position using BGN format from bgn_string
