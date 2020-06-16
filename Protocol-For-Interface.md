@@ -1,5 +1,7 @@
 UTI means **U**niversal Ultimate **T**ic-tac-toe **P**rotocol by the way.
 
+The engine should always be ready to receive and respond to commands, regardless if it is searching.
+
 ## UTI to Engine
 
 * `pos` - Set the *current position* of the engine followed by a subcommand on the same line, e.g. `pos start`.
