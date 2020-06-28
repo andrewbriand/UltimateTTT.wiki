@@ -23,7 +23,7 @@ The engine should always be ready to receive and respond to commands, regardless
 * `utiok` - As response to "uti".
 * `myid name=<name> version=<version>` - As response to "id".
 * `info` - Sent to the UI after the engine has stopped searching. This is followed by a list of key/value pairs on the same line separated by senicolons (e.g. `info bestmove=14;eval=150.12`). Below are the possible keys:
-    * `bestmove` - The best move found by the engine. An integer index
+    * `best_move` - The best move found by the engine. An integer index
     * `eval` - The score given by the engine to the current position. Positive if better for X and negative if better for O.
 
 ## TODOs
